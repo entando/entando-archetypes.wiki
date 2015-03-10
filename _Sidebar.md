@@ -1,1 +1,2 @@
 - [Home](https://github.com/entando/entando-archetypes/wiki)
+  - [How It Works](How-iT-Works)
