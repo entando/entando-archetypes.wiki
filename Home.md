@@ -1,4 +1,4 @@
-An archetype is an Maven project templating toolkit offering original pattern/model from which all other “things" of the same kind are made.
+An archetype is a Maven project templating toolkit offering original pattern/model from which all other “things" of the same kind are made.
 
 In this perspective, ```entando-archetypes``` project provides patterns to kickstart your basic Entando portal development and components.
 
