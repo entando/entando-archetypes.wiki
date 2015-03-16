@@ -12,3 +12,4 @@ Therefore, the Entando archetypes project includes the following modules:
 5. **portal-bootstrap** provides the archetype for basic Entando portal based on Bootstrap.
 6. **portal-generic** provides the archetype for generic Entando portal.
 
+In the page [How To Use] (https://github.com/entando/entando-archetypes/wiki/How-To-Use), you can find guidelines for installing the ```entando-archetypes```project, and using every Entando archetypes. 
