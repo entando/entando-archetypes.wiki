@@ -8,6 +8,7 @@ An Maven project is characterized by:
 * _a groupId_ is generally unique amongst an organization or a project
 * _artifactId_ is generally the name that the project is known by
 * _version_ is the version of the project
+
 Maven will ask these to you in three steps. Finally, Maven will ask you the package structure for your code.
 
 The Entando archetypes project includes the following modules:
