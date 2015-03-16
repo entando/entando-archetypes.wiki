@@ -2,7 +2,7 @@ An archetype is a Maven project templating toolkit offering original pattern/mod
 
 ```entando-archetypes``` provides the archetypes of _bundle_ for _content type_, _theme_, _widget_, of _plugin_, of _generic Entando portal_, and of _Entando portal_ based on _Boostrap_.
 
-An Maven project is characterized by:
+A Maven project is characterized by:
 * _a groupId_ is generally unique amongst an organization or a project
 * _artifactId_ is generally the name that the project is known by
 * _version_ is the version of the project
