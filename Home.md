@@ -1,9 +1,9 @@
 An archetype is a Maven project templating toolkit offering original pattern/model from which all other things of the same kind are made. In this perspective, ```entando-archetypes``` provides patterns to kickstart your basic Entando portal development and components.
 
 ```entando-archetypes``` provides the archetypes of:
-* _bundle_ for _content type_, _theme_, _widget_
-* _plugin_
-* _generic portal_
+* _Bundle_ for _Content Type_, _Theme_, _Widget_
+* _Plugin_
+* _Generic portal_
 * _Boostrap based portal_
 
 A Maven project is characterized by:
