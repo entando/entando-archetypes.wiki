@@ -1,4 +1,4 @@
-In this page the procedure for installing and using the ```entando-archetypes``` project is described.
+In this page the procedure to install and use the ```entando-archetypes``` project is described.
 
 * open your terminal 
 * create an empty directory for your project
