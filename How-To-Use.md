@@ -79,5 +79,34 @@ Choose org.entando.entando:entando-archetype-portal-generic version:
 10: 4.2.0-SNAPSHOT
 11: 4.2.0-TP1
 ```
+* If you want to join, for example, with the latest version of the Entando source code, you should choose the number 11:
 
-Choose a number: 11: 
+```bash
+Choose a number: 11: 11
+```
+* Type your _groupId_. It is generally unique amongst an organization or a project. You can type "_mycompany_".
+
+```bash
+Define value for property 'groupId': : mycompany
+```
+
+* Define the _artifactId_. It is generally the name of your project:
+
+```bash
+Define value for property 'artifactId': : myportalexample
+```
+* The following instructions are showed:
+
+```bash
+Define value for property 'version':  1.0-SNAPSHOT: : 
+Define value for property 'package':  mycompany: : 
+Confirm properties configuration:
+groupId: mycompany
+artifactId: myportalexample
+version: 1.0-SNAPSHOT
+package: mycompany
+ Y: : 
+```
+
+Finally, type Y. 
+Your Entando portal has been built successflully!
