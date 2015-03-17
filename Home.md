@@ -33,4 +33,4 @@ Maven will ask these to you in three steps. Finally, Maven will ask you the pack
 6. **portal-generic** provides the archetype for generic Entando portal. It is characterized by:
   * _artifactId_ -> _entando-archetype-portal-generic_ 
 
-In the page [How To Use] (https://github.com/entando/entando-archetypes/wiki/How-To-Use), you can find guidelines for installing the ```entando-archetypes```project, and using every Entando archetypes. 
+In the page [How To Use] (https://github.com/entando/entando-archetypes/wiki/How-To-Use), you can find guidelines for installing the ```entando-archetypes```project.
