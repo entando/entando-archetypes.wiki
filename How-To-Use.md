@@ -109,4 +109,5 @@ package: mycompany
 ```
 
 Finally, type Y. 
+
 Your Entando portal has been built successflully!
