@@ -53,7 +53,7 @@ The following options are showed:
 8: remote -> org.entando.entando:entando-archetype-portal-bootstrap (Archetype of Entando portal based on Twitter Bootstrap)
 9: remote -> org.entando.entando:entando-archetype-portal-generic (Archetype of generic Entando portal)
 ```
-**NOTE**: If the Entando projects are updated into Maven Central Repository, the options could change.
+**NOTE**: If the Entando projects are updated into Maven Central Repository, options could change.
 
 * Now you can choose the archetype:
 
