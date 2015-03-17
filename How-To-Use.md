@@ -39,3 +39,19 @@ mvn clean install -DskipTests
 ```bash
  $ mvn archetype:generate -Dfilter=entando
 ```
+
+The following options are showed:
+
+```bash
+1: remote -> org.entando.entando:entando-archetype-bundle-content (Archetype of Bundle for Content Type)
+2: remote -> org.entando.entando:entando-archetype-bundle-misc (Archetype of Bundle for Generic Misc related to Entando old version projects)
+3: remote -> org.entando.entando:entando-archetype-bundle-page-generic (Archetype of Bundle for Generic Page related to Entando old version projects)
+4: remote -> org.entando.entando:entando-archetype-bundle-showlet-generic (Archetype of Bundle for Generic Showlet related to Entando old version projects)
+5: remote -> org.entando.entando:entando-archetype-bundle-theme-generic (Archetype of Bundle for Theme)
+6: remote -> org.entando.entando:entando-archetype-bundle-widget-generic (Archetype of Bundle for Widget)
+7: remote -> org.entando.entando:entando-archetype-plugin-generic (Archetype of Widget)
+8: remote -> org.entando.entando:entando-archetype-portal-bootstrap (Archetype of Entando Portal based on Twitter Bootstrap)
+9: remote -> org.entando.entando:entando-archetype-portal-generic (Archetype of generic Entando Portal)
+```
+
+* Now choose the archetype
