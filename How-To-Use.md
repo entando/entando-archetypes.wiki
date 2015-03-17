@@ -1,11 +1,11 @@
 In this page the procedure to install and use the ```entando-archetypes``` project is described.
 
-* open your terminal 
-* create an empty directory for your project
+* Open your terminal 
+* Create an empty directory for your project
 
  `mkdir ~/my_new_project`
 
-* move to a directory of your choosing
+* Move to a directory of your choosing
 
  `cd ~/my_new_project`
   
@@ -17,7 +17,7 @@ git clone https://github.com/entando/entando-components
 git clone https://github.com/entando/entando-archetypes
 ```
 
-* install, in the following sequence, the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
+* Install, in the following sequence, the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
  
 ```bash
 cd entando-core
