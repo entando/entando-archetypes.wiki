@@ -34,3 +34,8 @@ cd entando-archetypes
 mvn clean install -DskipTests
 ```
 
+* Create an empty directory and generate a test web application:
+
+```bash
+ $ mvn archetype:generate -Dfilter=entando
+```
