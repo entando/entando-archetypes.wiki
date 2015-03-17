@@ -110,4 +110,4 @@ package: mycompany
 
 Finally, type Y. 
 
-Your Entando portal has been built successflully!
+Your Entando portal based on Boostrap has been built successflully!
