@@ -17,7 +17,7 @@ git clone https://github.com/entando/entando-components
 git clone https://github.com/entando/entando-archetypes
 ```
 
-* Install, in the following sequence, the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
+* install, in the following sequence, the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
  
 ```bash
 cd entando-core
@@ -50,8 +50,34 @@ The following options are showed:
 5: remote -> org.entando.entando:entando-archetype-bundle-theme-generic (Archetype of Bundle for Theme)
 6: remote -> org.entando.entando:entando-archetype-bundle-widget-generic (Archetype of Bundle for Widget)
 7: remote -> org.entando.entando:entando-archetype-plugin-generic (Archetype of Widget)
-8: remote -> org.entando.entando:entando-archetype-portal-bootstrap (Archetype of Entando Portal based on Twitter Bootstrap)
-9: remote -> org.entando.entando:entando-archetype-portal-generic (Archetype of generic Entando Portal)
+8: remote -> org.entando.entando:entando-archetype-portal-bootstrap (Archetype of Entando portal based on Twitter Bootstrap)
+9: remote -> org.entando.entando:entando-archetype-portal-generic (Archetype of generic Entando portal)
 ```
 
-* Now choose the archetype
+* Now you can choose the archetype:
+
+If you want to join with a basic Entando portal application based on Bootstrap, you have to type the number 9
+
+```bash
+Choose a number or apply filter (format: [groupId:]artifactId, case sensitive contains): : 9
+
+```
+
+* Choose the version project:
+
+```bash
+Choose org.entando.entando:entando-archetype-portal-generic version: 
+1: 2.4.0
+2: 2.4.0.1
+3: 3.0.0
+4: 3.0.0-01
+5: 3.0.0-02
+6: 3.2.0
+7: 3.2.0-01
+8: 4.0.0
+9: 4.0.0-01
+10: 4.2.0-SNAPSHOT
+11: 4.2.0-TP1
+```
+
+Choose a number: 11: 
