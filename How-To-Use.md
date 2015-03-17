@@ -80,7 +80,7 @@ Choose org.entando.entando:entando-archetype-portal-generic version:
 10: 4.2.0-SNAPSHOT
 11: 4.2.0-TP1
 ```
-* If you want to join, for example, with the latest version of the Entando source code, you should choose the number 11:
+* If you want to join, for instance, with the latest version of the Entando source code, you should choose the number 11:
 
 ```bash
 Choose a number: 11: 11
