@@ -107,7 +107,11 @@ version: 1.0-SNAPSHOT
 package: mycompany
  Y: : 
 ```
-
 Finally, type Y. 
 
-Your Entando portal based on Boostrap has been built successflully!
+Your Entando portal based on Boostrap, has been built successflully!
+
+As described in [Getting Started] (https://github.com/entando/entando-core/wiki/Getting-Started) page of [entando-core] (https://github.com/entando/entando-core) project, you can:
+
+* Enter the newly created folder of your _myportalexample_ project
+* Launch Jetty
