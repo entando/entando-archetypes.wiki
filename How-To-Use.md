@@ -57,7 +57,7 @@ The following options are showed:
 
 * Now you can choose the archetype:
 
-If you want to join with a basic Entando portal application based on Bootstrap, you have to type the 9 number:
+If you want to create your new portal application based on Bootstrap, you have to type the number 9:
 
 ```bash
 Choose a number or apply filter (format: [groupId:]artifactId, case sensitive contains): : 9
