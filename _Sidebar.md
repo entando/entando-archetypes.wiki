@@ -1,2 +1,2 @@
 - [Home](https://github.com/entando/entando-archetypes/wiki)
-  - [How To Use](How-To-Use)
+  - [How To Use The Archetypes](How-To-Use-The-Archetypes)
