@@ -1,4 +1,4 @@
-An archetype is a Maven project templating toolkit offering original pattern/model from which all other things of the same kind are made. In this perspective, ```entando-archetypes``` provides patterns to kickstart your basic Entando portal development and components.
+An archetype is a Maven project templating toolkit offering original pattern/model from which all other things of the same kind are made. In this perspective, ```entando-archetypes``` provides patterns to kickstart your basic Entando web applicaton development and components.
 
 ```entando-archetypes``` provides the archetypes of:
 * _Bundle_ for _Content Type_, _Theme_, _Widget_
@@ -27,10 +27,10 @@ Maven will ask these to you in three steps. Finally, Maven will ask you the pack
 4. **plugin** provides the archetype for plugin. It is characterized by:
   * _artifactId_ -> _entando-archetype-plugin-generic_ 
 
-5. **portal-bootstrap** provides the archetype for basic Entando portal based on Bootstrap. It is characterized by:
+5. **portal-bootstrap** provides the archetype for basic Entando web application based on Bootstrap. It is characterized by:
   * _artifactId_ -> _entando-archetype-portal-bootstrap_ 
 
-6. **portal-generic** provides the archetype for generic Entando portal. It is characterized by:
+6. **portal-generic** provides the archetype for generic Entando web application. It is characterized by:
   * _artifactId_ -> _entando-archetype-portal-generic_ 
 
 In the page [How To Use](https://github.com/entando/entando-archetypes/wiki/How-To-Use), you can find guidelines for installing the ```entando-archetypes```project.
