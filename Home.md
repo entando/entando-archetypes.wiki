@@ -1,10 +1,10 @@
 An archetype is a Maven project templating toolkit offering original pattern/model from which all other things of the same kind are made. In this perspective, ```entando-archetypes``` provides patterns to kickstart your basic Entando web application development and components.
 
 ```entando-archetypes``` provides the archetypes of:
-* _Bundle_ for _Content Type_, _Theme_, _Widget_
-* _Plugin_
+* _Bundle_ for _Content Type_, _Theme_, _Widget_, _Plugin_
 * _Generic web application_
-* _Boostrap based web application_
+*_Web Application based on Bootstrap
+* _Entando sample based on Inspinia toolkit_
 
 A Maven project is characterized by:
 * _a groupId_ is generally unique amongst an organization or a project
@@ -27,10 +27,13 @@ Maven will ask these to you in three steps. Finally, Maven will ask you the pack
 4. **plugin** provides the archetype for plugin. It is characterized by:
   * _artifactId_ -> _entando-archetype-plugin-generic_ 
 
-5. **portal-bootstrap** provides the archetype for basic Entando web application based on Bootstrap. It is characterized by:
+5. **entando-sample** provides the archetype for basic Entando web application based on Bootstrap. It is characterized by:
   * _artifactId_ -> _entando-archetype-portal-bootstrap_ 
 
 6. **portal-generic** provides the archetype for generic Entando web application. It is characterized by:
   * _artifactId_ -> _entando-archetype-portal-generic_ 
+7. **webapp-app-bpm** is the Maven archetype to build a generic web application based on Inspinia toolkit. It is 
+   characterized by: 
+ * _artifactId_ -> _entando-sample_ 
 
 In the page [How To Use](https://github.com/entando/entando-archetypes/wiki/How-To-Use), you can find guidelines for installing the ```entando-archetypes```project.
