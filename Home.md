@@ -36,4 +36,4 @@ Maven will ask these to you in three steps. Finally, Maven will ask you the pack
    characterized by: 
  * _artifactId_ -> _entando-sample_ 
 
-In the page [How To Use](https://github.com/entando/entando-archetypes/wiki/How-To-Use), you can find guidelines for installing the ```entando-archetypes```project.
+In the page [How To Use The Archetypes](https://github.com/entando/entando-archetypes/wiki/How-To-Use-The-Archetypes), you can find guidelines for installing the ```entando-archetypes```project.
